@@ -1,9 +1,21 @@
-# Entrada e saída de dados em C
+#include <stdio.h>
 
-Repositório criado com o objetivo de demonstrar entrada e saída de dados utilizando a biblioteca `stdio.h` na linguagem C.
+int main(){
+    char nome[50];
+    int idade;
+    int matricula;
 
-O projeto coloca em prática conceitos fundamentais, como:
-- declaração de variáveis
-- utilização de `printf()` e `scanf()`
-- armazenamento de dados em memória
-- manipulação básica de entrada e saída no terminal
+    printf ("Digite seu nome: \n");
+    scanf ("%s", nome);
+
+    printf ("Digite sua idade: ");
+    scanf ("%d", &idade);
+
+    printf ("Digite sua matricula: ");
+    scanf ("%d", &matricula);
+
+    printf ("Olá, %s! Você tem %d anos e sua matrícula é %d\n", nome, idade, matricula);
+
+    return 0;
+
+}
